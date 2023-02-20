@@ -1,0 +1,101 @@
+{
+  entities: {
+    chirps:
+  }
+  users: {
+    1: {
+      id: 1,
+      username: "jellybean",
+      email: "jb@hotmail.com"
+    },
+    2: {
+      id: 2,
+      username: "user500",
+      email: "user500@aol.com"
+    }
+  }
+  trails: {
+    1: {
+      id: 1,
+      park_id: 1000,
+      name: "Trail 1",
+      description: "A moderately difficult 4.5 mile hike.",
+      length: "4.5",
+      elevation: 500,
+      longitude: "37.698",
+      latitude: "-121.827",
+      type: "Loop"
+    }
+    2: {
+      id: 2,
+      park_id: 1000,
+      name: "Trail 2",
+      description: "An easy difficulty 2 mile hike.",
+      length: "2.0",
+      elevation: 700,
+      longitude: "38.698",
+      latitude: "-122.827",
+      type: "Out & back"
+    }
+  }
+  parks: {
+    1000: {
+      id: 1000,
+      name: "Wilderness Preserve",
+      description: "A 3 acre regional preserve with wildlife.",
+      longitude: "38.023",
+      latitude: "122.342"
+    }
+  }
+  reviews: {
+    1: {
+      id: 1,
+      rating: 4.5,
+      body: "Beautiful trails",
+      type: "park",
+      author_id: 1,
+      park_or_trail_id: 1000,
+      created_at: 2015-03-17 04:05:06
+    }
+    2: {
+      id: 2,
+      rating: 5,
+      body: "Had a great time!",
+      type: "trail",
+      author_id: 2,
+      park_or_trail_id: 2,
+      created_at: 2020-01-01 10:30:52
+    }
+  }
+  tags: {
+    1: {
+      id: 1,
+      body: "Birdwatching"
+    }
+    2: {
+      id: 2,
+      body: "Dogs on Leash"
+    }
+    3: {
+      id: 3,
+      body: "Wildflowers"
+    }
+  }
+  tagsToTrails: {
+    1: {
+      id: 1,
+      tag_id: 3,
+      trail_id: 1
+    }
+    2: {
+      id: 2,
+      tag_id: 2,
+      trail_id: 1
+    }
+    3: {
+      id: 3,
+      tag_id: 1,
+      trail_id: 2
+    }
+  }
+}
