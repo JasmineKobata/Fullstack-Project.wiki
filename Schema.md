@@ -54,7 +54,7 @@
 | body        | text      | not null                  |
 | type        | text      | not null                  |
 | author_id   | bigint    | not null, indexed, unique |
-| trail_id    | bigint    | not null, indexed, unique |
+| park_or_trail_id    | bigint    | not null, indexed, unique |
 | created_at  | datetime  | not null                  |
 * author_id references authors
 * trail_id references trails
