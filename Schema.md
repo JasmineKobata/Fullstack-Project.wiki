@@ -52,6 +52,7 @@
 | id          | bigint    | not null, primary key     |
 | rating      | integer   | not null                  |
 | body        | text      | not null                  |
+| type        | text      | not null                  |
 | author_id   | bigint    | not null, indexed, unique |
 | trail_id    | bigint    | not null, indexed, unique |
 | created_at  | datetime  | not null                  |
