@@ -19,13 +19,31 @@
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | bigint    | not null, primary key     |
+| park_id     | bigint    |                           |
 | name        | string    | not null, indexed, unique |
-| length      | integer   | not null                  |
+| description | string    | not null                  |
+| length      | varchar   | not null                  |
 | elevation   | integer   | not null                  |
+| longitude   | varchar   | not null                  |
+| latitude    | varchar   | not null                  |
 | type        | string    | not null                  |
 * index on name, unique: true
+* belongs_to park
 * has_many reviews
 * has_many tags
+
+## parks
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | bigint    | not null, primary key     |
+| name        | string    | not null, indexed, unique |
+| description | string    | not null                  |
+| longitude   | varchar   | not null                  |
+| latitude    | varchar   | not null                  |
+* index on name, unique: true
+* has_many trails
+* has_many reviews
 
 ## reviews
 
@@ -50,3 +68,13 @@
 | id          | bigint    | not null, primary key |
 | body        | string    | not null              |
 * has_many trails
+
+## tagsToTrails
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | bigint    | not null, primary key |
+| tag_id      | bigint    | not null              |
+| trail_id    | bigint    | not null              |
+* belongs_to trail
+* belongs_to tag
