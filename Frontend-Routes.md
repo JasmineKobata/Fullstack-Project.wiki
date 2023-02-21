@@ -1,0 +1,19 @@
+* `/`
+  * `Splash`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/feed`
+  * `TrailIndex`
+    * `TrailIndexItem`
+* `trails/:trailId`
+  * `TrailShow`
+  * `ReviewIndex`
+    * `ReviewIndexItem`
+* `/parks/:parkId`
+  * `ParkShow`
+* `/users/:userId`
+  * `ProfileComponent`
+  * `ReviewIndex`
+    * `ReviewIndexItem`
