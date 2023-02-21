@@ -61,21 +61,3 @@
 * index on [:author_id, :trail_id], unique: true
 * belongs_to author
 * belongs_to trail
-
-## tags
-
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | bigint    | not null, primary key |
-| body        | string    | not null              |
-* has_many trails
-
-## tagsToTrails
-
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | bigint    | not null, primary key |
-| tag_id      | bigint    | not null              |
-| trail_id    | bigint    | not null              |
-* belongs_to trail
-* belongs_to tag
