@@ -19,7 +19,7 @@
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | bigint    | not null, primary key     |
-| park_id     | bigint    |                           |
+| park_id     | bigint    | not null, indexed, unique |
 | name        | string    | not null, indexed, unique |
 | description | string    | not null                  |
 | length      | varchar   | not null                  |
