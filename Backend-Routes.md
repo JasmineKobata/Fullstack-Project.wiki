@@ -1,9 +1,9 @@
 ## HTML
-## API Endpoints
 * `GET /`
+## API Endpoints
 ### `users`
 * `GET /api/users` - returns user information
-* `POST /api/users` - sign up
+* `POST /api/users/:id` - sign up
 ### `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
