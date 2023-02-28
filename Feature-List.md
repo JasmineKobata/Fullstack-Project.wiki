@@ -17,4 +17,4 @@
 ### 6. Search Parks & Trails (1 day)
 ### 7. Profile (1 day)
 * Users have a private & public profile
-### 9. README (0.5 days)
+### 8. README (0.5 days)
