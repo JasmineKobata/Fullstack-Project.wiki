@@ -30,7 +30,6 @@
 * index on name, unique: true
 * belongs_to park
 * has_many reviews
-* has_many tags
 
 ## parks
 
