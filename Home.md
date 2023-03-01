@@ -1,8 +1,8 @@
-Welcome to the Trailblazers wiki!
+Welcome to the Trailblazer wiki!
 
-## Trailblazers
+## Trailblazer
 
-[Trailblazers Live](https://github.com/JasmineKobata/Fullstack-Project/wiki)
+[Trailblazer Live](https://trailblazer.onrender.com/)
 * [Feature List](https://github.com/JasmineKobata/Fullstack-Project/wiki/Feature-List)
 * [Schema](https://github.com/JasmineKobata/Fullstack-Project/wiki/Schema)
 * [SampleState](https://github.com/JasmineKobata/Fullstack-Project/wiki/Sample-State)
