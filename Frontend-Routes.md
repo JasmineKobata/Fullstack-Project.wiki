@@ -4,7 +4,7 @@
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/feed`
+* `/explore`
   * `TrailIndex`
     * `TrailIndexItem`
 * `trails/:trailId`
