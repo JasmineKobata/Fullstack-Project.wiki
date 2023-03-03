@@ -21,6 +21,7 @@
 | id          | bigint    | not null, primary key     |
 | park_id     | bigint    | not null                  |
 | name        | string    | not null, indexed, unique |
+| difficulty  | string    | not null                  |
 | description | string    | not null                  |
 | length      | string    | not null                  |
 | elevation   | integer   | not null                  |
